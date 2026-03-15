@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komunitas Rebo Graji</title>
+    <link rel="stylesheet" href="style.css"> <style>
+        /* Mencegah scroll di halaman induk */
+        body, html { width: 100%; height: 100vh; margin: 0; padding: 0; overflow: hidden; background-color: #121212; }
+        /* Iframe raksasa untuk menampilkan website-mu */
+        .web-frame { width: 100%; height: 100vh; border: none; display: block; }
+    </style>
+</head>
+<body>
+
+    <div id="welcome-modal" class="welcome-modal">
+        <div class="welcome-content">
+            <div class="welcome-icon">🤝</div>
+            <h2>Wilujeng Dugi ing Rebo Graji!</h2>
+            <p>Halo Dulur! Sugeng rawuh wonten markas digital rombongan rebo graji. papan  kula lan panjenengan menjalin silaturahmi, berbagi criyos, lan yasa solidaritas tanpa wates.</p>
+            <button id="close-welcome" class="glow-btn">Sumonggo Mlebet</button>
+        </div>
+    </div>
+
+    <div id="youtube-audio-container" style="display: none;"></div>
+
+    <iframe src="beranda.html" class="web-frame" title="Main Content"></iframe>
+
+        <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const welcomeModal = document.getElementById("welcome-modal");
+            const btnCloseWelcome = document.getElementById("close-welcome");
+            const ytContainer = document.getElementById("youtube-audio-container");
+
+            // 1. LANGSUNG MUNCULKAN POP-UP SETIAP KALI HALAMAN DIBUKA/DIREFRESH
+            setTimeout(() => {
+                welcomeModal.classList.add("show");
+            }, 500);
+
+            // 2. FUNGSI SAAT TOMBOL GAS EXPLORE DIKLIK
+            if(btnCloseWelcome) {
+                btnCloseWelcome.addEventListener("click", function() {
+                    // Tutup pop up
+                    welcomeModal.classList.remove("show");
+
+                    // Putar lagu Durmagati!
+                    const videoId = "Fgk8dNmPgL0"; 
+                    ytContainer.innerHTML = `<iframe width="10" height="10" src="https://www.youtube.com/embed/${videoId}?autoplay=1&loop=1&playlist=${videoId}" frameborder="0" allow="autoplay; encrypted-media"></iframe>`;
+                });
+            }
+        });
+    </script>
+</body>
+</html>

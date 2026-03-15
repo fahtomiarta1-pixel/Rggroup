@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri - Rebo Graji</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Rebo <span>Graji</span></div>
+            <div class="links">
+                <div class="link"><a href="beranda.html">Beranda</a></div>
+                <div class="link"><a href="tentang.html">Tentang</a></div>
+                <div class="link"><a href="keanggotaan.html">Keanggotaan</a></div>
+                <div class="link"><a href="kegiatan.html">Kegiatan</a></div>
+                <div class="link active"><a href="galeri.html">Galeri</a></div>
+                <div class="link"><a href="kontak.html">Kontak</a></div>
+            </div>
+            <i class="fa-solid fa-moon theme-switch" id="theme-switch"></i>
+        </div>
+        
+        <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        
+        <div class="dropdown">
+            <div class="links">
+                <a href="beranda.html">Beranda</a>
+                <a href="tentang.html">Tentang</a>
+                <a href="keanggotaan.html">Keanggotaan</a>
+                <a href="kegiatan.html">Kegiatan</a>
+                <a href="galeri.html">Galeri</a>
+                <a href="kontak.html">Kontak</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section class="gallery-section">
+        <div class="gallery-header" data-aos="fade-down" data-aos-duration="1500">
+            <h1>Dokumentasi <span>Seduluran</span></h1>
+            <p>Rekam jejak aksi nyata, kebersamaan, dan solidaritas keluarga besar Rebo Graji di tengah masyarakat.</p>
+        </div>
+
+        <div class="gallery-container">
+            <div class="gallery-item" data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="100">
+                <img src="https://i.ibb.co.com/932vDbTM/IMG-2026-02-08-21-14-21-678.jpg" alt="Kegiatan Rebo Graji 1">
+                <div class="gallery-overlay">
+                    <h3>Nyolong Kambel</h3>
+                    <p>Membantu Warga Sekitar</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="200">
+                <img src="https://i.ibb.co.com/MyxLPWRt/Screenshot-20260315-112151-Photos.jpg" alt="Kegiatan Rebo Graji 2">
+                <div class="gallery-overlay">
+                    <h3>Melarisi UMKM</h3>
+                    <p>Rapat & Diskusi Program</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="300">
+                <img src="img/galeri-3.jpg" alt="Kegiatan Rebo Graji 3">
+                <div class="gallery-overlay">
+                    <h3>Gotong Royong</h3>
+                    <p>Kerja Bakti Lingkungan</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="400">
+                <img src="img/galeri-4.jpg" alt="Kegiatan Rebo Graji 4">
+                <div class="gallery-overlay">
+                    <h3>Bantuan Bencana</h3>
+                    <p>Aksi Tanggap Darurat</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="500">
+                <img src="img/galeri-5.jpg" alt="Kegiatan Rebo Graji 5">
+                <div class="gallery-overlay">
+                    <h3>Malam Keakraban</h3>
+                    <p>Mempererat Tali Persaudaraan</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="600">
+                <img src="img/galeri-6.jpg" alt="Kegiatan Rebo Graji 6">
+                <div class="gallery-overlay">
+                    <h3>Edukasi Pemuda</h3>
+                    <p>Berbagi Ilmu & Keahlian</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>Made with <i class="fa-regular fa-wine-bottle fa-shake" style="color: rgb(255, 212, 59);"></i> for <span>Tomblok RG</span></p>
+            <p>Copyright &copy; 2026 All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>AOS.init({ offset: 0 });</script>
+    <script src="script.js"></script>
+</body>
+</html>
